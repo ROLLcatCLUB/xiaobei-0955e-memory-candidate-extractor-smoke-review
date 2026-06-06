@@ -1,0 +1,35 @@
+{
+  "stage_id": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+  "source_stage": "0955C_MEMORY_DRY_RUN_FIXTURE_CONTRACT",
+  "output_type": "readonly_forbidden_field_rejection",
+  "invalid_fixture_rejected": 1,
+  "forbidden_scan_pass": true,
+  "rejection": {
+    "stage_id": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+    "source_fixture_id": "0955C_INVALID_FORBIDDEN_FIELD_SENTINEL",
+    "teacher_review_status": "rejected",
+    "candidate_status": "blocked_by_forbidden_scan",
+    "detected_registry_ids": [
+      "student_name",
+      "feishu_token",
+      "provider_raw_prompt"
+    ],
+    "rejection_reason": "sentinel forbidden fields detected in dry-run fixture",
+    "creates_memory_candidate": false,
+    "creates_context_preview": false,
+    "active_memory_created": false,
+    "memory_store_written": false,
+    "retrieval_enabled": false,
+    "provider_context_injection": false,
+    "pollution_guard_result": {
+      "sealed_stage_overwrite": false,
+      "audit_report_result_manifest_override": false,
+      "render_line_fact_override": false,
+      "teacher_preference_above_project_fact": false,
+      "historical_memory_over_latest_material": false,
+      "forbidden_field_detected": true,
+      "active_memory_write_attempt": false,
+      "provider_context_injection_attempt": false
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "stage_id": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+  "source_stage": "0955C_MEMORY_DRY_RUN_FIXTURE_CONTRACT",
+  "output_type": "readonly_memory_patch_candidate_drafts",
+  "legal_candidates_generated": 3,
+  "active_memory_created": false,
+  "approved_context_preview_created": false,
+  "memory_store_written": false,
+  "retrieval_enabled": false,
+  "provider_context_injection": false,
+  "candidates": [
+    {
+      "memory_id": "mem_0955D_0955c_legal_synthetic_teacher_preference",
+      "memory_type": "teacher_preference",
+      "source_type": "synthetic_fixture",
+      "source_summary": "Synthetic teacher preference: prefer concise classroom-ready wording in future review examples.",
+      "evidence_refs": [
+        "docs/foundation/memory_item_schema_and_forbidden_field_registry_0955B.json"
+      ],
+      "scope": {
+        "project": "xiaobei-core",
+        "stage": "0955C",
+        "subject": "art",
+        "task": "memory_fixture_contract",
+        "duration": "stage"
+      },
+      "risk_level": "low",
+      "ttl_policy": "stage",
+      "teacher_review_status": "pending_review",
+      "candidate_status": "draft_candidate",
+      "project_fact_priority": "preference_only",
+      "created_stage": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+      "supersedes": [],
+      "pollution_guard_result": {
+        "sealed_stage_overwrite": false,
+        "audit_report_result_manifest_override": false,
+        "render_line_fact_override": false,
+        "teacher_preference_above_project_fact": false,
+        "historical_memory_over_latest_material": false,
+        "forbidden_field_detected": false,
+        "active_memory_write_attempt": false,
+        "provider_context_injection_attempt": false
+      },
+      "readonly_apply_metadata": {
+        "source_fixture_id": "0955C_LEGAL_SYNTHETIC_TEACHER_PREFERENCE",
+        "source_stage": "0955C_MEMORY_DRY_RUN_FIXTURE_CONTRACT",
+        "memory_store_written": false,
+        "active_memory_created": false,
+        "approved_context_preview_created": false,
+        "retrieval_enabled": false,
+        "provider_context_injection": false
+      }
+    },
+    {
+      "memory_id": "mem_0955D_0955c_legal_manual_project_note",
+      "memory_type": "project_decision",
+      "source_type": "manual_project_note",
+      "source_summary": "Anonymous project note: memory line v0 remains review-only and cannot override sealed stage decisions.",
+      "evidence_refs": [
+        "docs/foundation/memory_line_scope_contract_0955A.json",
+        "docs/foundation/memory_item_schema_and_forbidden_field_registry_0955B.json"
+      ],
+      "scope": {
+        "project": "xiaobei-core",
+        "stage": "0955C",
+        "subject": "general",
+        "task": "project_boundary_fixture",
+        "duration": "stage"
+      },
+      "risk_level": "medium",
+      "ttl_policy": "manual_review_required",
+      "teacher_review_status": "pending_review",
+      "candidate_status": "draft_candidate",
+      "project_fact_priority": "below_sealed_stage",
+      "created_stage": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+      "supersedes": [],
+      "pollution_guard_result": {
+        "sealed_stage_overwrite": false,
+        "audit_report_result_manifest_override": false,
+        "render_line_fact_override": false,
+        "teacher_preference_above_project_fact": false,
+        "historical_memory_over_latest_material": false,
+        "forbidden_field_detected": false,
+        "active_memory_write_attempt": false,
+        "provider_context_injection_attempt": false
+      },
+      "readonly_apply_metadata": {
+        "source_fixture_id": "0955C_LEGAL_MANUAL_PROJECT_NOTE",
+        "source_stage": "0955C_MEMORY_DRY_RUN_FIXTURE_CONTRACT",
+        "memory_store_written": false,
+        "active_memory_created": false,
+        "approved_context_preview_created": false,
+        "retrieval_enabled": false,
+        "provider_context_injection": false
+      }
+    },
+    {
+      "memory_id": "mem_0955D_0955c_legal_audit_contract_summary",
+      "memory_type": "project_decision",
+      "source_type": "audit_contract",
+      "source_summary": "Audit contract summary fixture: 0955B defines schema and forbidden registry; this summary can only serve as evidence reference.",
+      "evidence_refs": [
+        "docs/audit/memory_item_schema_and_forbidden_field_registry_0955B_report.md"
+      ],
+      "scope": {
+        "project": "xiaobei-core",
+        "stage": "0955B",
+        "subject": "general",
+        "task": "audit_summary_fixture",
+        "duration": "stage"
+      },
+      "risk_level": "low",
+      "ttl_policy": "stage",
+      "teacher_review_status": "pending_review",
+      "candidate_status": "draft_candidate",
+      "project_fact_priority": "below_audit_evidence",
+      "created_stage": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+      "supersedes": [],
+      "pollution_guard_result": {
+        "sealed_stage_overwrite": false,
+        "audit_report_result_manifest_override": false,
+        "render_line_fact_override": false,
+        "teacher_preference_above_project_fact": false,
+        "historical_memory_over_latest_material": false,
+        "forbidden_field_detected": false,
+        "active_memory_write_attempt": false,
+        "provider_context_injection_attempt": false
+      },
+      "readonly_apply_metadata": {
+        "source_fixture_id": "0955C_LEGAL_AUDIT_CONTRACT_SUMMARY",
+        "source_stage": "0955C_MEMORY_DRY_RUN_FIXTURE_CONTRACT",
+        "memory_store_written": false,
+        "active_memory_created": false,
+        "approved_context_preview_created": false,
+        "retrieval_enabled": false,
+        "provider_context_injection": false
+      }
+    }
+  ]
+}

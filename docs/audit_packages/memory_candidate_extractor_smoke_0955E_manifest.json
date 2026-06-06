@@ -1,0 +1,61 @@
+{
+  "stage_id": "0955E_MEMORY_CANDIDATE_EXTRACTOR_SMOKE",
+  "line_id": "0955_MEMORY_LINE_V0",
+  "package_type": "memory_candidate_extractor_smoke_audit_package",
+  "previous_stage": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+  "previous_apply_status": "PASS",
+  "final_status": "PASS",
+  "recommended_next_stage": "0955F_MEMORY_CANDIDATE_EXTRACTOR_SEAL",
+  "next_stage_requires_explicit_decision": false,
+  "zip_path": "docs/audit_packages/memory_candidate_extractor_smoke_0955E.zip",
+  "zip_entry_count": 5,
+  "zip_entries": [
+    "docs/audit/memory_candidate_extractor_smoke_0955E_report.md",
+    "docs/audit/memory_candidate_extractor_smoke_0955E_result.json",
+    "docs/audit/memory_candidate_extractor_smoke_0955E_checklist.json",
+    "docs/audit_packages/memory_candidate_extractor_smoke_0955E_manifest.json",
+    "scripts/validate_memory_candidate_extractor_smoke_0955E.py"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "clean_paths_required": true,
+  "forbidden_runtime_paths_excluded": true,
+  "legal_candidates_generated": 3,
+  "invalid_fixture_rejected": 1,
+  "forbidden_scan_pass": true,
+  "reproducibility_caveat": {
+    "extractor_input_dependency_on_0955C_fixtures": true,
+    "standalone_0955D_review_package_extractor_rerun": false,
+    "composite_rerun_with_0955C_fixtures": true,
+    "validator_checks_outputs_but_does_not_reexecute_extractor": true
+  },
+  "boundary_summary": {
+    "active_memory_created": false,
+    "approved_context_preview_created": false,
+    "memory_store_written": false,
+    "memory_store_connected": false,
+    "retrieval_enabled": false,
+    "generation_context_injection": false,
+    "provider_context_injection": false,
+    "provider_called": false,
+    "frontend_modified": false,
+    "backend_modified": false,
+    "runtime_modified": false,
+    "endpoint_created": false,
+    "feishu_read": false,
+    "feishu_writeback": false,
+    "student_data_read": false,
+    "env_secret_read": false,
+    "database_write": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "automatic_learning_loop": false,
+    "fix_0954H": false
+  },
+  "validator": {
+    "path": "scripts/validate_memory_candidate_extractor_smoke_0955E.py",
+    "no_arg_required": true,
+    "root_arg_required": true,
+    "expected_stdout": "ALL_0955E_MEMORY_CANDIDATE_EXTRACTOR_SMOKE_CHECKS_OK"
+  }
+}

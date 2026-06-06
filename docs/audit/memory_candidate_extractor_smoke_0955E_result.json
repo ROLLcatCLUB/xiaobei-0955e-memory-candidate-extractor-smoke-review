@@ -1,0 +1,63 @@
+{
+  "stage_id": "0955E_MEMORY_CANDIDATE_EXTRACTOR_SMOKE",
+  "line_id": "0955_MEMORY_LINE_V0",
+  "stage_type": "smoke_only",
+  "previous_stage": "0955D_MEMORY_CANDIDATE_EXTRACTOR_READONLY_APPLY",
+  "previous_apply_status": "PASS",
+  "final_status": "PASS",
+  "recommended_next_stage": "0955F_MEMORY_CANDIDATE_EXTRACTOR_SEAL",
+  "next_stage_requires_explicit_decision": false,
+  "legal_candidates_generated": 3,
+  "invalid_fixture_rejected": 1,
+  "forbidden_scan_pass": true,
+  "allowed_teacher_review_statuses": [
+    "pending_review",
+    "rejected"
+  ],
+  "allowed_candidate_statuses": [
+    "draft_candidate",
+    "blocked_by_forbidden_scan"
+  ],
+  "output_smoke_pass": true,
+  "composite_extractor_rerun_pass": true,
+  "boundary_status": "PASS",
+  "reproducibility_caveat": {
+    "extractor_input_dependency_on_0955C_fixtures": true,
+    "standalone_0955D_review_package_extractor_rerun": false,
+    "composite_rerun_with_0955C_fixtures": true,
+    "validator_checks_outputs_but_does_not_reexecute_extractor": true,
+    "caveat_summary": "0955D review package contains extractor and outputs but not 0955C input fixtures; extractor rerun requires a composite tree that includes 0955C fixtures."
+  },
+  "boundary_flags": {
+    "active_memory_created": false,
+    "approved_context_preview_created": false,
+    "memory_store_written": false,
+    "memory_store_connected": false,
+    "memory_read": false,
+    "memory_write": false,
+    "retrieval_enabled": false,
+    "generation_context_injection": false,
+    "provider_context_injection": false,
+    "provider_called": false,
+    "frontend_modified": false,
+    "backend_modified": false,
+    "runtime_modified": false,
+    "endpoint_created": false,
+    "server_deploy": false,
+    "feishu_read": false,
+    "feishu_writeback": false,
+    "student_data_read": false,
+    "env_secret_read": false,
+    "database_write": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "automatic_learning_loop": false,
+    "fix_0954H": false
+  },
+  "smoke_evidence": {
+    "legal_output": "outputs/memory_line_0955D/legal_memory_patch_candidates_0955D.json",
+    "invalid_rejection_output": "outputs/memory_line_0955D/invalid_forbidden_field_rejection_0955D.json",
+    "extractor": "scripts/memory_candidate_extractor_readonly_0955D.py",
+    "validator_0955D": "scripts/validate_memory_candidate_extractor_readonly_apply_0955D.py"
+  }
+}

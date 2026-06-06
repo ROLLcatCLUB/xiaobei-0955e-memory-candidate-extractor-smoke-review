@@ -1,0 +1,123 @@
+{
+  "stage_id": "0955E_MEMORY_CANDIDATE_EXTRACTOR_SMOKE",
+  "checklist": [
+    {
+      "id": "previous_apply_status",
+      "expected": "PASS",
+      "actual": "PASS",
+      "pass": true
+    },
+    {
+      "id": "legal_candidates_generated",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "invalid_fixture_rejected",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "id": "forbidden_scan_pass",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "teacher_review_status_allowed",
+      "expected": [
+        "pending_review",
+        "rejected"
+      ],
+      "actual": [
+        "pending_review",
+        "pending_review",
+        "pending_review",
+        "rejected"
+      ],
+      "pass": true
+    },
+    {
+      "id": "candidate_status_allowed",
+      "expected": [
+        "draft_candidate",
+        "blocked_by_forbidden_scan"
+      ],
+      "actual": [
+        "draft_candidate",
+        "draft_candidate",
+        "draft_candidate",
+        "blocked_by_forbidden_scan"
+      ],
+      "pass": true
+    },
+    {
+      "id": "active_memory_created_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "approved_context_preview_created_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "memory_store_written_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "retrieval_enabled_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "provider_context_injection_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "provider_called_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "runtime_and_server_untouched",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "fix_0954H_false",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "standalone_0955D_review_package_extractor_rerun",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "composite_rerun_with_0955C_fixtures",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "validator_checks_outputs_but_does_not_reexecute_extractor",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ]
+}
